@@ -85,12 +85,12 @@ to third-party and database endpoints via the Segment.io API.
 |EventName| Event Trigger|
 |----------|---------------|
 `TTHEME_ThemePageView_themeView`| occurs when a docs page is viewed|
-`TTHEME_CodeBlock_copyCodeBlockClick | occurs when the copy code block button is clicked|
-`TTHEME_CreateIssue_createAnIssueClick | occurs when the Create Issue button is clicked |
+`TTHEME_CodeBlock_copyCodeBlockClick` | occurs when the copy code block button is clicked|
+`TTHEME_CreateIssue_createAnIssueClick` | occurs when the Create Issue button is clicked |
 `TTHEME_EditPage_editThisPageClick` | occurs when the Edit this Page button is clicked |
 `TTHEME_ExternalLinkClick_gatsbyTheme` | occurs when a Link to an external site is clicked |
 `TTHEME_InternalLinkClick_gatsbyTheme` | occurs when a Link to an internal site is clicked |
-`TTHEME_TableOfContents_tableOfContentsClick | occurs when a link in the Table of Contents is clicked |
+`TTHEME_TableOfContents_tableOfContentsClick` | occurs when a link in the Table of Contents is clicked |
 
 ### Tessen Instrumentation Example
 The `gatsby-theme-newrelic` module includes a [useTessen](https://github.com/newrelic/gatsby-theme-newrelic/tree/develop/packages/gatsby-theme-newrelic#usetessen).
