@@ -1,7 +1,7 @@
-# Docs Site Event Data & Instrumentation
+# Theme Event Data & Instrumentation
 
 <!-- toc -->
-- [Docs Site Event Data & Instrumentation](#docs-site-event-data--instrumentation)
+- [Theme Event Data & Instrumentation](#theme-event-data--instrumentation)
   - [New Relic Browser Agent Events](#new-relic-browser-agent-events)
     - [Event data](#event-data)
     - [Action Name](#action-name)
