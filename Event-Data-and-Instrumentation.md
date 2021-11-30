@@ -61,6 +61,8 @@ these attributes are attached to each action.
 |`externalLink_click`| occurs when a external link is clicked. Use `navInteractionType` attribute to filter for nav-related clicks|
 |`internalLink_click`| occurs when an internal link is clicked. Use `navInteractionType` attribute to filter for nav-related clicks|
 |`navInteraction`| occurs when the left nav is filtered via text input, when a menu item is toggled open/closed.|
+|`localeDropDownClick`| occurs when a locale button is clicked from the Global Header Dropdown|
+|`darkModeToggleClick`| Occurs when the Dark Mode toggle button is clicked |
 
 ### Browser Instrumentation Example
 
