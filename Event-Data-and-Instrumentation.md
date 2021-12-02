@@ -63,6 +63,7 @@ these attributes are attached to each action.
 |`navInteraction`| occurs when the left nav is filtered via text input, when a menu item is toggled open/closed.|
 |`localeDropDownClick`| occurs when a locale button is clicked from the Global Header Dropdown|
 |`darkModeToggleClick`| Occurs when the Dark Mode toggle button is clicked |
+|`relatedResourcesLinkClick`| Occurs when a related resource link is clicked. has a property of href and currentUrl |
 
 ### Browser Instrumentation Example
 
