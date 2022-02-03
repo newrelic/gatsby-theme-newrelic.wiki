@@ -49,6 +49,7 @@ these attributes are attached to each action.
 
 |ActionName |Action Trigger|
 |-------|------------------|
+|`error404` | occurs when a user lands on a 404 page|
 |`404_redirect`| occurs when a specified URL is redirected to a 404 page|
 |`swiftypeSearch_input`| occurs when a user inputs a search into the global search bar|
 |`swiftypeSearchResult_click`| occurs when a search result is clicked |
